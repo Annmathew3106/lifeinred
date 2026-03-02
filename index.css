@@ -1,0 +1,122 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* ================= BODY ================= */
+body {
+    background: linear-gradient(120deg, #fff5f5, #ffeaea);
+    color: #333;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background: linear-gradient(90deg, #7a0000, #a80000);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 50px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+}
+
+/* Navbar Buttons */
+.nav-right button {
+    background: transparent;
+    border: none;
+    margin-left: 20px;
+    height: 42px;
+    width: 110px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+/* Navbar Links */
+.nav-right a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+}
+
+/* Hover Effect */
+.nav-right button:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= CONTENT SECTION ================= */
+.content {
+    max-width: 950px;
+    margin: 150px auto 70px auto;
+    padding: 50px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(139, 0, 0, 0.18);
+    text-align: center;
+    line-height: 1.9;
+    transition: transform 0.3s ease;
+}
+
+/* Soft lift on hover */
+.content:hover {
+    transform: translateY(-4px);
+}
+
+/* Heading */
+.content h1 {
+    color: #8B0000;
+    font-size: 34px;
+    margin-bottom: 30px;
+    letter-spacing: 1.2px;
+}
+
+/* Decorative underline */
+.content h1::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: #8B0000;
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+/* Paragraph */
+.content p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #555;
+    text-align: justify;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .navbar {
+        padding-right: 20px;
+    }
+
+    .nav-right button {
+        width: 90px;
+        margin-left: 12px;
+    }
+
+    .content {
+        margin: 120px 20px;
+        padding: 30px;
+    }
+
+    .content h1 {
+        font-size: 26px;
+    }
+}
